@@ -1,0 +1,11 @@
+# Personal progress data
+.drill_data.json
+.pres_subj_data.json
+.si_data.json
+.ser_estar_data.json
+.por_para_data.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
